@@ -1,2 +1,1 @@
-Welcome to the pufferfish wiki!
-
+![pufferfish](images/puffer.png)
