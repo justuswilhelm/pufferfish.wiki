@@ -43,3 +43,23 @@
 
 ## Neovim
  - `e`: Start neovim
+
+# Useful functions
+
+Function Name | Description
+:------------ |:----------
+`dotfiles` | Pull latest dotfiles from pufferfish repository
+`fish_greeting` | Show greeting
+`fish_prompt` | Show prompt
+`fish_right_prompt` | Show right prompt
+`git_status` | Show git status
+`is_darwin` | Return 0 if system is macOS
+`is_linux` | Return 0 if system is linux
+`makeenv` | Create python 3 environment and install requirements
+`moon` | Show moon
+`pubkey` | Copy id_rsa.pub into clipboard
+`pvdd` | Pipe file into dd using pipeviewer
+`random_mac` | Echo random MAC address
+`rmenv` | Remove Python 3 environment folder at env/
+`weather` | Echo weather forecast from wttr.in
+`webcheck` | Check whether certain standard web files exist
