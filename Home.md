@@ -3,4 +3,4 @@
 # Tutorials
 
 - [tmux quickstart](tmux_quickstart)
-- [fish quickstart](fish_quickstart)
+- [fish quickstart](fish-quickstart)
